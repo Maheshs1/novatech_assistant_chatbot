@@ -73,8 +73,10 @@ def main():
   
   while True:
     try:
-      query = input("User: ")  
-      if query in ["exit", "quit"]:
+      query = input("User: ").strip()  
+      if not query:
+        continue
+      if query.lower() in ["exit", "quit"]:
         break  
       elif query == '/reset':
         histories = []
