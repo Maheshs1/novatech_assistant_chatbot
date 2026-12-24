@@ -100,36 +100,7 @@ def main():
       print("Byee 👋... good to see you")
       break
     except Exception as e:
-      print(f"Error processing the request: Try again. {e}")
+      print(f"Error processing the request: Try again.")
 
 if __name__ == '__main__':  
-  main()  
-    
- 
-  # question_history = histories.copy()
-  # question_history.append({"role":"user","parts": [{"text": query}]})
-  # print(question_history)
-  # stream = ask(question=question_history)
-  # full_reply = ""
-  # last_info = ""
-  # print("bot: ", end="")
-  # for chunk in stream:
-  #   if chunk.text:
-  #     print(chunk.text, end="", flush=True)
-  #     full_reply += chunk.text
-  #   last_info = chunk
-  # if last_info.candidates[0].finish_reason != 'STOP':
-  #   continue
-
-  # print()
-  # histories.append({"role":"user","parts": [{"text": query}]})
-  # histories.append({"role":"model", "parts": [{"text": full_reply}]})  
-  # if last_info == "":
-  #   continue
-
-  # cost = last_info.usage_metadata.prompt_token_count*MODEL["in"]/1_000_000 + last_info.usage_metadata.candidates_token_count*MODEL["out"]/1_000_000
-  # total_cost+=cost
-  # print(f"{last_info.usage_metadata.total_token_count} ${cost:.9f} ${total_cost:.9f}")  
-  
-
-
+  main()       
